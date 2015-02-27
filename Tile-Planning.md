@@ -30,7 +30,7 @@ This means that minimum number N of tiles for X terrain types is ![x + 4 * (x * 
     3 terrain types: 18 tiles
     4 terrain types: 34 tiles
     9 terrain types as “present on 2p hamlets”, counting forest and such as tiles: 189 tiles
-    [etc...](http://www.wolframalpha.com/input/?i=x%2B+5%28x+*+%28x-1%29%29+%2F+2%3B+x+%3D+9)
+[etc...](http://www.wolframalpha.com/input/?i=x%2B+5%28x+*+%28x-1%29%29+%2F+2%3B+x+%3D+9)
 
 So 4 primary types + 4 secondary types (each of whom can border any single primary type but not each other) would be only 290 tiles.
 
