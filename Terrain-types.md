@@ -44,7 +44,7 @@ These can only border a distinct (and preferably short) list of other types.
 
 #### Asphalt
 * Flat as dirt, with different detailtex and possibly road markings
-* Can border: Dirt, Structure, Concrete
+* Can border: Dirt, Structure, (Concrete)
 
 #### Concrete
 * Artificial analog of Hills
