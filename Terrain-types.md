@@ -1,6 +1,19 @@
 # This aims to be the complete list of terrain types
 Which will be needed, and what rules they should obey, with reference images if possible.
 
+###Splat meta-types
+There are just 4 types of detailtex available, so these should be fairly generic.
+They can also possibly be combined within a single tile and even within a single terrain type.
+#### Flat noise
+* Similar to default diffuse noise detail texture
+* Used for dirt and such rugged surfaces
+#### Cracked
+* Use for rough natural textures with large-scale crack features
+#### Strands
+* Another way to call grassy organic things while pretending this can be reusable
+#### Rectangular
+* Aka "artificial", to be used on concrete and structure surfaces.
+
 ## Primary types
 These can border each other primary type and thus present a combinatorial explosion.
 
