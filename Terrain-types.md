@@ -23,13 +23,14 @@ These can border each other primary type and thus present a combinatorial explos
 #### Dirt
 * Normal flat terrain with nothing special about it. 
 * Splat type: flat.
-* Reference images: [pretty boring](http://www.megalithic.co.uk/a558/a312/gallery/England/Wiltshire/Avebury/Silbury_Hill/Silbury_Aerial.jpg) [in most cases](http://www.english-heritage.org.uk/content/properties/silbury-hill/gallery-for-silbury-hill/gallerysilburygallery3.jpg). Even when [on water](http://www.davidsanger.com/images/bay/2-241-37.coyotehills.m.jpg).
+
 
 
 #### Hill
 * Low, smooth elevation with sufficient steepness to block vehicles, but not bots.
 * Should allow manually placeable ramps for vehicle access.
 * Splat type: flat, cracked
+* Reference images: [pretty boring](http://www.megalithic.co.uk/a558/a312/gallery/England/Wiltshire/Avebury/Silbury_Hill/Silbury_Aerial.jpg) [in most cases](http://www.english-heritage.org.uk/content/properties/silbury-hill/gallery-for-silbury-hill/gallerysilburygallery3.jpg). Even when [on water](http://www.davidsanger.com/images/bay/2-241-37.coyotehills.m.jpg).
 
 #### Ford/Shore
 * Depth 6 water area, allowing land units to move with tolerable speed malus as well as passage of small surface boats.
