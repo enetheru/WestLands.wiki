@@ -1,7 +1,7 @@
-## This aims to be the complete list of terrain types
+# This aims to be the complete list of terrain types
 Which will be needed, and what rules they should obey, with reference images if possible.
 
-### Primary types
+## Primary types
 These can border each other primary type and thus present a combinatorial explosion.
 
 #### Dirt
@@ -19,8 +19,8 @@ These can border each other primary type and thus present a combinatorial explos
 * Should allow specially placeable ramps for vehicle and bot access.
 * Has geometry elements.
 
-### Inner types
-These can only border other primary types, and possibly not even all primary types.
+## Secondary types
+These can only border a distinct (and preferably short) list of other types.
 
 #### Grassland
 * Flat as dirt, but with some vegetation
