@@ -7,8 +7,10 @@ They can also possibly be combined within a single tile and even within a single
 #### Flat noise
 * Similar to default diffuse noise detail texture
 * Used for dirt and such rugged surfaces
+
 #### Cracked
 * Use for rough natural textures with large-scale crack features
+
 #### Strands
 * Another way to call grassy organic things while pretending this can be reusable
 #### Rectangular
