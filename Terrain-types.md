@@ -1,5 +1,5 @@
 # This aims to be the complete list of terrain types
-Which will be needed, and what rules they should obey, with reference images if possible.
+Which will **ever** be needed, and what rules they should obey, with reference images if possible.
 
 ###Splat meta-types
 There are just 4 types of detailtex available, so these should be fairly generic.
