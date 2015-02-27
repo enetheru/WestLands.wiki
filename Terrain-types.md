@@ -13,6 +13,7 @@ They can also possibly be combined within a single tile and even within a single
 
 #### Strands
 * Another way to call grassy organic things while pretending this can be reusable
+
 #### Rectangular
 * Aka "artificial", to be used on concrete and structure surfaces.
 
