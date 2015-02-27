@@ -11,7 +11,7 @@ They can also possibly be combined within a single tile and even within a single
 #### Cracked
 * Use for rough natural textures with large-scale crack features
 
-#### Strands
+#### [Strands](https://www.filterforge.com/filters/4739.jpg)
 * Another way to call grassy organic things while pretending this can be reusable
 
 #### Rectangular
