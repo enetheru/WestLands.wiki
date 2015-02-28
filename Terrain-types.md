@@ -36,6 +36,9 @@ These can border each other primary type and thus present a combinatorial explos
 * Depth 6 water area, allowing land units to move with tolerable speed malus as well as passage of small surface boats.
 * Splat type: flat
 
+#### Ocean
+* deep water
+
 #### Mountain
 * Sharp, high elevation with flat top. Only spiders or jumpers can pass the border.
 * Should allow specially placeable ramps for vehicle and bot access.
