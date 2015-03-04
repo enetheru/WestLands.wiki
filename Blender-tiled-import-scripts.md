@@ -3,6 +3,10 @@ the goal is to make an import script that takes a tiled xml document another ble
 @paremeters
 * input tmx
 * input blend
+* linked?
 
-@actions
+@buttons
 * make happen
+
+@action
+# loop through csv data and pull from input blend to either copy or instance the tiles to create map. all properties should be gotten from the tiled.tmx xml file.
