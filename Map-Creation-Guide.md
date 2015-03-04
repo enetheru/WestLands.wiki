@@ -6,11 +6,11 @@ paint a map
 
 save map
 
-open up map tmx
+open up map tmx in text editor
 
 copy csv data to spreadsheet
 
-copy "1" and paste special over the entire map with 'subtract' to reduce the tilenumbers of all cells by -1
+copy "1" and 'paste special' over the entire region with 'subtract' to reduce the tilenumbers of all cells by -1
 
 save as csv
 
