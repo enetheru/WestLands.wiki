@@ -10,7 +10,7 @@ There will always be cliffs between non smooth matching height, for instance fro
 ### Ocean
     Default Texture = Rock & Sand
     Default splat =  
-    height = -60
+    height = -64
 ### Ford/Shore
     Default Texture = Sand
     Default splat = 
@@ -22,16 +22,17 @@ There will always be cliffs between non smooth matching height, for instance fro
 ### Hills
     Default Texture = Rock & Grass
     Default splat = 
-    height = 64
+    height = 128
 ### mountains
     Default Texture = Rock & Dirt
     Default splat = 
-    height = 128
+    height = 196-256 depending on testing
 
 ## Secondary types
 are defined by what they mix with to get the height values and variations.
 These will be added as needed otherwise they create too much mayhem in the mixing.
 ### Swamp
+    height = -10-20 depending on testing
 ### Dirt
 ### Asphalt
 ### Concrete
